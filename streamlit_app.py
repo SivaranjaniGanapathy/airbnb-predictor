@@ -37,8 +37,7 @@ LOCATIONS = {
 }
 
 st.title("Sydney Airbnb Price Predictor")
-st.caption("Replication of Milunovich & Nasrabadi (2026) using 2026 Inside Airbnb data. "
-           "Estimates are approximate (test RMSE about AUD 496).")
+st.caption("Estimates are approximate (test RMSE about AUD 496).")
 
 c1, c2 = st.columns(2)
 with c1:
