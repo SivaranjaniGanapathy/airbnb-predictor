@@ -1,0 +1,10 @@
+# Extra packages used by notebooks/ML_project.ipynb (Google Colab already ships pandas/numpy/sklearn)
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+vaderSentiment
+arch
+shap
+matplotlib
